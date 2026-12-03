@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T14:58:31.867Z",
+  "actualizado": "2026-12-03T19:24:17.495Z",
   "total": 116,
   "dias": {
     "monday": [
@@ -32,7 +32,7 @@
         "total_episodios": 12,
         "hora_jst": "01:17",
         "airing_at": 1796573820,
-        "score": null,
+        "score": "4.20",
         "formato": "TV_SHORT",
         "generos": [
           "Drama",
@@ -100,6 +100,24 @@
           "Fantasy"
         ],
         "estudio": "Build Dream"
+      },
+      {
+        "mal_id": 64717,
+        "anilist_id": 214593,
+        "titulo": "Yuusanchi! from Yuuhachi",
+        "titulo_ingles": "YU-SANCHi! from YU-HACHi",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
+        "episodio_actual": 19,
+        "total_episodios": null,
+        "hora_jst": "11:00",
+        "airing_at": 1796608800,
+        "score": null,
+        "formato": "TV_SHORT",
+        "generos": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "estudio": "Fanworks"
       },
       {
         "mal_id": 65119,
@@ -479,6 +497,24 @@
         "estudio": "B.CMAY PICTURES"
       },
       {
+        "mal_id": 62218,
+        "anilist_id": 214974,
+        "titulo": "Da Xia Shou Mu Ren",
+        "titulo_ingles": "The Guardian of Daxia",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
+        "episodio_actual": 23,
+        "total_episodios": 59,
+        "hora_jst": "11:00",
+        "airing_at": 1796781600,
+        "score": null,
+        "formato": "ONA",
+        "generos": [
+          "Action",
+          "Fantasy"
+        ],
+        "estudio": "Soyep"
+      },
+      {
         "mal_id": 52480,
         "anilist_id": 152677,
         "titulo": "Tantei wa Mou, Shindeiru. Season 2",
@@ -597,24 +633,6 @@
     ],
     "thursday": [
       {
-        "mal_id": 62218,
-        "anilist_id": 214974,
-        "titulo": "Da Xia Shou Mu Ren",
-        "titulo_ingles": "The Guardian of Daxia",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
-        "episodio_actual": 22,
-        "total_episodios": 59,
-        "hora_jst": "11:00",
-        "airing_at": 1796263200,
-        "score": null,
-        "formato": "ONA",
-        "generos": [
-          "Action",
-          "Fantasy"
-        ],
-        "estudio": "Soyep"
-      },
-      {
         "mal_id": 61297,
         "anilist_id": 188753,
         "titulo": "Gekkan! Nanmono Anime",
@@ -638,10 +656,10 @@
         "titulo": "PetitCure: Precure Fairies Season 4",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": null,
         "hora_jst": "18:30",
-        "airing_at": 1796290200,
+        "airing_at": 1796895000,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -656,10 +674,10 @@
         "titulo": "Sylvanian Families: Freya no Colorful Everyday",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218942-P2vuXzw9knaY.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 12,
         "hora_jst": "19:19",
-        "airing_at": 1796293140,
+        "airing_at": 1796897940,
         "score": null,
         "formato": "TV_SHORT",
         "generos": [
@@ -674,10 +692,10 @@
         "titulo": "FX Senshi Kurumi-chan",
         "titulo_ingles": "FX Fighter Kurumi-chan",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 12,
         "hora_jst": "21:30",
-        "airing_at": 1796301000,
+        "airing_at": 1796905800,
         "score": "6.70",
         "formato": "TV",
         "generos": [
@@ -692,10 +710,10 @@
         "titulo": "Girls und Panzer: Motto Love Love Sakusen desu!",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg",
-        "episodio_actual": 9,
+        "episodio_actual": 10,
         "total_episodios": 12,
         "hora_jst": "23:30",
-        "airing_at": 1796308200,
+        "airing_at": 1796913000,
         "score": "7.50",
         "formato": "TV",
         "generos": [
@@ -709,10 +727,10 @@
         "titulo": "Koori no Jouheki 2nd Season",
         "titulo_ingles": "The Ramparts of Ice Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 13,
         "hora_jst": "23:56",
-        "airing_at": 1796309760,
+        "airing_at": 1796914560,
         "score": "8.20",
         "formato": "TV",
         "generos": [
@@ -729,10 +747,10 @@
         "titulo": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
         "titulo_ingles": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199068-2afNaytl50Ko.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": null,
         "hora_jst": "24:00",
-        "airing_at": 1796223600,
+        "airing_at": 1796828400,
         "score": "5.80",
         "formato": "TV",
         "generos": [
@@ -748,10 +766,10 @@
         "titulo": "Tensei Shitara Ken Deshita 2nd Season",
         "titulo_ingles": "Reincarnated as a Sword Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 12,
         "hora_jst": "24:30",
-        "airing_at": 1796225400,
+        "airing_at": 1796830200,
         "score": "7.50",
         "formato": "ONA",
         "generos": [
@@ -767,10 +785,10 @@
         "titulo": "Juuou Mujin Dandivine",
         "titulo_ingles": "Dandivine",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213068-aFSedkY5bQ4m.png",
-        "episodio_actual": 9,
+        "episodio_actual": 10,
         "total_episodios": 12,
         "hora_jst": "24:30",
-        "airing_at": 1796225400,
+        "airing_at": 1796830200,
         "score": "5.00",
         "formato": "TV",
         "generos": [
@@ -785,10 +803,10 @@
         "titulo": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
         "titulo_ingles": "A Returner's Magic Should be Special Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg",
-        "episodio_actual": 9,
+        "episodio_actual": 10,
         "total_episodios": null,
         "hora_jst": "24:45",
-        "airing_at": 1796226300,
+        "airing_at": 1796831100,
         "score": "7.00",
         "formato": "TV",
         "generos": [
@@ -806,10 +824,10 @@
         "titulo": "Hyouken no Majutsushi ga Sekai wo Suberu II",
         "titulo_ingles": "The Iceblade Sorcerer Shall Rule the World II",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
-        "episodio_actual": 9,
+        "episodio_actual": 10,
         "total_episodios": null,
         "hora_jst": "01:28",
-        "airing_at": 1796315280,
+        "airing_at": 1796920080,
         "score": "6.60",
         "formato": "TV",
         "generos": [
@@ -1066,10 +1084,10 @@
         "titulo": "Tetsuryou! meet with Tetsudou Musume",
         "titulo_ingles": "TETSURYO! Meet With Tetsudou Musume",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
-        "episodio_actual": 9,
+        "episodio_actual": 10,
         "total_episodios": 12,
         "hora_jst": "24:00",
-        "airing_at": 1796310000,
+        "airing_at": 1796914800,
         "score": "6.00",
         "formato": "TV",
         "generos": [
@@ -1083,10 +1101,10 @@
         "titulo": "Kizu darake Seijo yori Houfuku wo Komete Season2",
         "titulo_ingles": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": null,
         "hora_jst": "24:00",
-        "airing_at": 1796310000,
+        "airing_at": 1796914800,
         "score": "6.10",
         "formato": "TV_SHORT",
         "generos": [
@@ -1096,33 +1114,15 @@
         "estudio": "Imageworks Studio, Imagica Infos"
       },
       {
-        "mal_id": 64717,
-        "anilist_id": 214593,
-        "titulo": "Yuusanchi! from Yuuhachi",
-        "titulo_ingles": "YU-SANCHi! from YU-HACHi",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
-        "episodio_actual": 18,
-        "total_episodios": null,
-        "hora_jst": "24:00",
-        "airing_at": 1796310000,
-        "score": null,
-        "formato": "TV_SHORT",
-        "generos": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "estudio": "Fanworks"
-      },
-      {
         "mal_id": 59741,
         "anilist_id": 180136,
         "titulo": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
         "titulo_ingles": "The Exiled Heavy Knight Knows How to Game the System",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-        "episodio_actual": 23,
+        "episodio_actual": 24,
         "total_episodios": 26,
         "hora_jst": "24:26",
-        "airing_at": 1796311560,
+        "airing_at": 1796916360,
         "score": "6.80",
         "formato": "TV",
         "generos": [
@@ -1721,24 +1721,6 @@
         "estudio": "MOZU STUDIOS"
       },
       {
-        "mal_id": null,
-        "anilist_id": 155723,
-        "titulo": "Wushen Zhuzai: Da Wei Pian",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155723-hM261Imc5yfd.png",
-        "episodio_actual": 434,
-        "total_episodios": 448,
-        "hora_jst": "11:00",
-        "airing_at": 1796522400,
-        "score": "6.90",
-        "formato": "ONA",
-        "generos": [
-          "Action",
-          "Fantasy"
-        ],
-        "estudio": "Ruo Hong Culture"
-      },
-      {
         "mal_id": 64398,
         "anilist_id": 213356,
         "titulo": "Guangyin Zhi Wai 2",
@@ -1756,6 +1738,24 @@
           "Fantasy"
         ],
         "estudio": "Yien Animation"
+      },
+      {
+        "mal_id": null,
+        "anilist_id": 155723,
+        "titulo": "Wushen Zhuzai: Da Wei Pian",
+        "titulo_ingles": null,
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155723-hM261Imc5yfd.png",
+        "episodio_actual": 434,
+        "total_episodios": 448,
+        "hora_jst": "11:00",
+        "airing_at": 1796522400,
+        "score": "6.90",
+        "formato": "ONA",
+        "generos": [
+          "Action",
+          "Fantasy"
+        ],
+        "estudio": "Ruo Hong Culture"
       },
       {
         "mal_id": 62717,
@@ -1805,7 +1805,7 @@
         "total_episodios": 24,
         "hora_jst": "17:00",
         "airing_at": 1796544000,
-        "score": "8.10",
+        "score": "8.20",
         "formato": "TV",
         "generos": [
           "Sports"
@@ -1971,7 +1971,7 @@
         "total_episodios": null,
         "hora_jst": "23:00",
         "airing_at": 1796565600,
-        "score": "6.20",
+        "score": "6.10",
         "formato": "TV",
         "generos": [
           "Action",
