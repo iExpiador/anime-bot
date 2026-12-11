@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T07:27:27.144Z",
-  "total": 114,
+  "actualizado": "2026-12-11T09:00:42.726Z",
+  "total": 115,
   "dias": {
     "monday": [
       {
@@ -100,6 +100,24 @@
           "Fantasy"
         ],
         "estudio": "Build Dream"
+      },
+      {
+        "mal_id": 64717,
+        "anilist_id": 214593,
+        "titulo": "Yuusanchi! from Yuuhachi",
+        "titulo_ingles": "YU-SANCHi! from YU-HACHi",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
+        "episodio_actual": 21,
+        "total_episodios": null,
+        "hora_jst": "11:00",
+        "airing_at": 1797213600,
+        "score": null,
+        "formato": "TV_SHORT",
+        "generos": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "estudio": "Fanworks"
       },
       {
         "mal_id": 65119,
@@ -487,7 +505,7 @@
         "total_episodios": 13,
         "hora_jst": "21:30",
         "airing_at": 1797424200,
-        "score": "7.00",
+        "score": "6.90",
         "formato": "TV",
         "generos": [
           "Comedy",
@@ -619,10 +637,10 @@
         "titulo": "PetitCure: Precure Fairies Season 4",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217624-Cwkze5dZ5txL.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": null,
         "hora_jst": "18:30",
-        "airing_at": 1796895000,
+        "airing_at": 1797499800,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -637,10 +655,10 @@
         "titulo": "Sylvanian Families: Freya no Colorful Everyday",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218942-P2vuXzw9knaY.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "19:19",
-        "airing_at": 1796897940,
+        "airing_at": 1797502740,
         "score": null,
         "formato": "TV_SHORT",
         "generos": [
@@ -655,10 +673,10 @@
         "titulo": "FX Senshi Kurumi-chan",
         "titulo_ingles": "FX Fighter Kurumi-chan",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206401-8cAebkI0i8BA.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "21:30",
-        "airing_at": 1796905800,
+        "airing_at": 1797510600,
         "score": "6.70",
         "formato": "TV",
         "generos": [
@@ -673,10 +691,10 @@
         "titulo": "Girls und Panzer: Motto Love Love Sakusen desu!",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx188034-oRwVKBMezOOk.jpg",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 12,
         "hora_jst": "23:30",
-        "airing_at": 1796913000,
+        "airing_at": 1797517800,
         "score": "7.50",
         "formato": "TV",
         "generos": [
@@ -690,10 +708,10 @@
         "titulo": "Koori no Jouheki 2nd Season",
         "titulo_ingles": "The Ramparts of Ice Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213805-Nokui3uWlIlw.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 13,
         "hora_jst": "23:56",
-        "airing_at": 1796914560,
+        "airing_at": 1797519360,
         "score": "8.30",
         "formato": "TV",
         "generos": [
@@ -787,10 +805,10 @@
         "titulo": "Hyouken no Majutsushi ga Sekai wo Suberu II",
         "titulo_ingles": "The Iceblade Sorcerer Shall Rule the World II",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212503-sXBpRZr96c4e.jpg",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": null,
         "hora_jst": "01:28",
-        "airing_at": 1796920080,
+        "airing_at": 1797524880,
         "score": "6.50",
         "formato": "TV",
         "generos": [
@@ -806,16 +824,34 @@
         "titulo": "Mazenchu",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217577-bYfoFScj9Pwi.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": null,
         "hora_jst": "09:50",
-        "airing_at": 1796950200,
+        "airing_at": 1797555000,
         "score": null,
         "formato": "TV_SHORT",
         "generos": [
           "Slice of Life"
         ],
         "estudio": "Studio Nanahoshi"
+      },
+      {
+        "mal_id": 62958,
+        "anilist_id": 202846,
+        "titulo": "Zhen Hun Jie 5",
+        "titulo_ingles": "RAKSHASA STREET 5",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
+        "episodio_actual": 2,
+        "total_episodios": 30,
+        "hora_jst": "12:00",
+        "airing_at": 1797562800,
+        "score": null,
+        "formato": "ONA",
+        "generos": [
+          "Action",
+          "Fantasy"
+        ],
+        "estudio": "L² Studio"
       },
       {
         "mal_id": 62039,
@@ -1006,10 +1042,10 @@
         "titulo": "Tetsuryou! meet with Tetsudou Musume",
         "titulo_ingles": "TETSURYO! Meet With Tetsudou Musume",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199594-moYKzlfIH03U.jpg",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 12,
         "hora_jst": "24:00",
-        "airing_at": 1796914800,
+        "airing_at": 1797519600,
         "score": "6.00",
         "formato": "TV",
         "generos": [
@@ -1023,10 +1059,10 @@
         "titulo": "Kizu darake Seijo yori Houfuku wo Komete Season2",
         "titulo_ingles": "With Vengeance, Sincerely, Your Broken Saintess Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b212144-9qJMcEdy4Xbo.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": null,
         "hora_jst": "24:00",
-        "airing_at": 1796914800,
+        "airing_at": 1797519600,
         "score": "6.20",
         "formato": "TV_SHORT",
         "generos": [
@@ -1036,33 +1072,15 @@
         "estudio": "Imageworks Studio, Imagica Infos"
       },
       {
-        "mal_id": 64717,
-        "anilist_id": 214593,
-        "titulo": "Yuusanchi! from Yuuhachi",
-        "titulo_ingles": "YU-SANCHi! from YU-HACHi",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
-        "episodio_actual": 20,
-        "total_episodios": null,
-        "hora_jst": "24:00",
-        "airing_at": 1796914800,
-        "score": null,
-        "formato": "TV_SHORT",
-        "generos": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "estudio": "Fanworks"
-      },
-      {
         "mal_id": 59741,
         "anilist_id": 180136,
         "titulo": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
         "titulo_ingles": "The Exiled Heavy Knight Knows How to Game the System",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180136-gtMTCRlOD4OE.jpg",
-        "episodio_actual": 24,
+        "episodio_actual": 25,
         "total_episodios": 26,
         "hora_jst": "24:26",
-        "airing_at": 1796916360,
+        "airing_at": 1797521160,
         "score": "6.80",
         "formato": "TV",
         "generos": [
@@ -1156,7 +1174,7 @@
         "total_episodios": null,
         "hora_jst": "09:30",
         "airing_at": 1797035400,
-        "score": "6.00",
+        "score": "5.90",
         "formato": "TV",
         "generos": [
           "Comedy",
@@ -1341,7 +1359,7 @@
         "total_episodios": 20,
         "hora_jst": "18:25",
         "airing_at": 1797067500,
-        "score": "7.00",
+        "score": "7.10",
         "formato": "TV",
         "generos": [
           "Drama",
@@ -1894,7 +1912,7 @@
         "total_episodios": 12,
         "hora_jst": "22:00",
         "airing_at": 1797166800,
-        "score": "6.40",
+        "score": "6.30",
         "formato": "TV",
         "generos": [
           "Comedy",
@@ -1930,7 +1948,7 @@
         "total_episodios": null,
         "hora_jst": "23:00",
         "airing_at": 1797170400,
-        "score": "6.20",
+        "score": "6.10",
         "formato": "TV",
         "generos": [
           "Action",
