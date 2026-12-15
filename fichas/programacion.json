@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T07:31:40.873Z",
+  "actualizado": "2026-12-15T13:46:55.492Z",
   "total": 110,
   "dias": {
     "monday": [
@@ -32,7 +32,7 @@
         "total_episodios": 12,
         "hora_jst": "01:17",
         "airing_at": 1797783420,
-        "score": "4.10",
+        "score": "4.00",
         "formato": "TV_SHORT",
         "generos": [
           "Drama",
@@ -124,10 +124,10 @@
         "titulo": "Hotaru no Yomeiri: Choitashi",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": null,
         "hora_jst": "18:00",
-        "airing_at": 1797238800,
+        "airing_at": 1797843600,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -142,10 +142,10 @@
         "titulo": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
         "titulo_ingles": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "21:30",
-        "airing_at": 1797251400,
+        "airing_at": 1797856200,
         "score": "7.60",
         "formato": "TV",
         "generos": [
@@ -160,10 +160,10 @@
         "titulo": "Tensei Goblin Dakedo Shitsumon Aru?",
         "titulo_ingles": "So What's Wrong with Getting Reborn as a Goblin?",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "22:00",
-        "airing_at": 1797253200,
+        "airing_at": 1797858000,
         "score": "6.40",
         "formato": "ONA",
         "generos": [
@@ -182,10 +182,10 @@
         "titulo": "PSYЯEN",
         "titulo_ingles": "PSYREN",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
-        "episodio_actual": 8,
+        "episodio_actual": 9,
         "total_episodios": null,
         "hora_jst": "23:00",
-        "airing_at": 1797256800,
+        "airing_at": 1797861600,
         "score": "6.90",
         "formato": "TV",
         "generos": [
@@ -222,10 +222,10 @@
         "titulo": "Mahou Shoujo Ikusei Keikaku: restart",
         "titulo_ingles": "MAGICAL GIRL RAISING PROJECT restart",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "02:00",
-        "airing_at": 1797267600,
+        "airing_at": 1797872400,
         "score": "6.20",
         "formato": "TV",
         "generos": [
@@ -242,10 +242,10 @@
         "titulo": "Jueshi Zhan Hun 2",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213188-zwmmMVqqUjh8.png",
-        "episodio_actual": 28,
+        "episodio_actual": 29,
         "total_episodios": 100,
         "hora_jst": "11:00",
-        "airing_at": 1797300000,
+        "airing_at": 1797904800,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -261,10 +261,10 @@
         "titulo": "Kyouran Reijou Nia Liston",
         "titulo_ingles": "Nia Liston: The Merciless Maiden",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 25,
         "hora_jst": "21:25",
-        "airing_at": 1797337500,
+        "airing_at": 1797942300,
         "score": "7.40",
         "formato": "TV",
         "generos": [
@@ -279,10 +279,10 @@
         "titulo": "Shiotaiou no Satou-san ga Ore ni dake Amai",
         "titulo_ingles": "The Cold Sato-san is Only Sweet to Me",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "22:00",
-        "airing_at": 1797339600,
+        "airing_at": 1797944400,
         "score": "6.50",
         "formato": "TV",
         "generos": [
@@ -791,7 +791,7 @@
         "total_episodios": null,
         "hora_jst": "01:28",
         "airing_at": 1797524880,
-        "score": "6.50",
+        "score": "6.60",
         "formato": "TV",
         "generos": [
           "Action",
@@ -845,7 +845,7 @@
         "total_episodios": 26,
         "hora_jst": "18:40",
         "airing_at": 1797586800,
-        "score": "5.20",
+        "score": "5.30",
         "formato": "TV_SHORT",
         "generos": [
           "Comedy"
@@ -919,7 +919,7 @@
         "total_episodios": 12,
         "hora_jst": "21:25",
         "airing_at": 1797596700,
-        "score": "5.80",
+        "score": "5.90",
         "formato": "TV",
         "generos": [
           "Adventure",
@@ -973,7 +973,7 @@
         "total_episodios": 12,
         "hora_jst": "23:30",
         "airing_at": 1797604200,
-        "score": "7.60",
+        "score": "7.70",
         "formato": "TV",
         "generos": [
           "Drama",
@@ -1669,7 +1669,7 @@
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx155723-hM261Imc5yfd.png",
         "episodio_actual": 436,
-        "total_episodios": 448,
+        "total_episodios": 506,
         "hora_jst": "11:00",
         "airing_at": 1797732000,
         "score": "6.90",
@@ -1745,7 +1745,7 @@
         "total_episodios": null,
         "hora_jst": "17:00",
         "airing_at": 1797753600,
-        "score": "7.30",
+        "score": "7.40",
         "formato": "TV",
         "generos": [
           "Action",
@@ -1970,7 +1970,7 @@
         "total_episodios": 12,
         "hora_jst": "23:30",
         "airing_at": 1797777000,
-        "score": "6.70",
+        "score": "6.60",
         "formato": "TV",
         "generos": [
           "Comedy",
