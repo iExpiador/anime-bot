@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T13:46:55.492Z",
-  "total": 110,
+  "actualizado": "2026-12-16T08:25:12.902Z",
+  "total": 108,
   "dias": {
     "monday": [
       {
@@ -297,10 +297,10 @@
         "titulo": "Chitose-kun wa Ramune Bin no Naka Part 2",
         "titulo_ingles": "Chitose Is in the Ramune Bottle 2nd Cour",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 11,
         "hora_jst": "23:00",
-        "airing_at": 1797343200,
+        "airing_at": 1797948000,
         "score": "7.80",
         "formato": "TV",
         "generos": [
@@ -315,10 +315,10 @@
         "titulo": "Choujun! Choujou Senpai",
         "titulo_ingles": "Super Psychic Policeman Chojo",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200294-E6KIgkFaJOfG.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "23:00",
-        "airing_at": 1797343200,
+        "airing_at": 1797948000,
         "score": "6.50",
         "formato": "TV",
         "generos": [
@@ -333,10 +333,10 @@
         "titulo": "Battle Spirits [Re] Zekkai no Kuu",
         "titulo_ingles": "Battle Spirits [Re] Zekkai No Ku",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": null,
         "hora_jst": "23:00",
-        "airing_at": 1797343200,
+        "airing_at": 1797948000,
         "score": "5.10",
         "formato": "TV",
         "generos": [
@@ -351,10 +351,10 @@
         "titulo": "Gensou Suikoden",
         "titulo_ingles": "Suikoden",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 23,
         "hora_jst": "23:30",
-        "airing_at": 1797345000,
+        "airing_at": 1797949800,
         "score": "5.70",
         "formato": "TV",
         "generos": [
@@ -367,36 +367,15 @@
     ],
     "wednesday": [
       {
-        "mal_id": 63489,
-        "anilist_id": 207809,
-        "titulo": "Sora wa Akai Kawa no Hotori",
-        "titulo_ingles": "Red River",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207809-cpS7CAyjN7iP.jpg",
-        "episodio_actual": 24,
-        "total_episodios": 24,
-        "hora_jst": "01:35",
-        "airing_at": 1797352500,
-        "score": "6.10",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Adventure",
-          "Drama",
-          "Fantasy",
-          "Romance"
-        ],
-        "estudio": "Tatsunoko Production"
-      },
-      {
         "mal_id": 59415,
         "anilist_id": 179876,
         "titulo": "DARK MACHINE: The Animation",
         "titulo_ingles": "DARK MACHINE THE ANIMATION",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 11,
         "hora_jst": "01:45",
-        "airing_at": 1797353100,
+        "airing_at": 1797957900,
         "score": "5.20",
         "formato": "TV",
         "generos": [
@@ -424,32 +403,15 @@
         "estudio": "Pie in the sky"
       },
       {
-        "mal_id": 63151,
-        "anilist_id": 204656,
-        "titulo": "mofusand",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
-        "episodio_actual": 50,
-        "total_episodios": null,
-        "hora_jst": "08:00",
-        "airing_at": 1797375600,
-        "score": "6.50",
-        "formato": "ONA",
-        "generos": [
-          "Slice of Life"
-        ],
-        "estudio": "Monster's Egg"
-      },
-      {
         "mal_id": 62248,
         "anilist_id": 199409,
         "titulo": "Yi Nian Yongheng 4",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199409-tZnVTAQ9P6fY.png",
-        "episodio_actual": 24,
+        "episodio_actual": 25,
         "total_episodios": 46,
         "hora_jst": "11:00",
-        "airing_at": 1797386400,
+        "airing_at": 1797991200,
         "score": "7.10",
         "formato": "ONA",
         "generos": [
@@ -458,24 +420,6 @@
           "Fantasy"
         ],
         "estudio": "B.CMAY PICTURES"
-      },
-      {
-        "mal_id": 62218,
-        "anilist_id": 214974,
-        "titulo": "Da Xia Shou Mu Ren",
-        "titulo_ingles": "The Guardian of Daxia",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
-        "episodio_actual": 25,
-        "total_episodios": 59,
-        "hora_jst": "11:00",
-        "airing_at": 1797386400,
-        "score": null,
-        "formato": "ONA",
-        "generos": [
-          "Action",
-          "Fantasy"
-        ],
-        "estudio": "Soyep"
       },
       {
         "mal_id": 52480,
@@ -579,10 +523,10 @@
         "titulo": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
         "titulo_ingles": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "24:00",
-        "airing_at": 1797346800,
+        "airing_at": 1797951600,
         "score": "7.30",
         "formato": "TV",
         "generos": [
@@ -595,6 +539,24 @@
       }
     ],
     "thursday": [
+      {
+        "mal_id": 62218,
+        "anilist_id": 214974,
+        "titulo": "Da Xia Shou Mu Ren",
+        "titulo_ingles": "The Guardian of Daxia",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg",
+        "episodio_actual": 26,
+        "total_episodios": 59,
+        "hora_jst": "11:00",
+        "airing_at": 1797472800,
+        "score": null,
+        "formato": "ONA",
+        "generos": [
+          "Action",
+          "Fantasy"
+        ],
+        "estudio": "Soyep"
+      },
       {
         "mal_id": 61297,
         "anilist_id": 188753,
