@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T21:54:38.612Z",
-  "total": 106,
+  "actualizado": "2026-12-18T21:43:42.815Z",
+  "total": 101,
   "dias": {
     "monday": [
       {
@@ -244,7 +244,7 @@
         "total_episodios": 12,
         "hora_jst": "02:00",
         "airing_at": 1797872400,
-        "score": "6.20",
+        "score": "6.30",
         "formato": "TV",
         "generos": [
           "Action",
@@ -310,6 +310,23 @@
         "estudio": "Tezuka Productions"
       },
       {
+        "mal_id": 63151,
+        "anilist_id": 204656,
+        "titulo": "mofusand",
+        "titulo_ingles": null,
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
+        "episodio_actual": 51,
+        "total_episodios": null,
+        "hora_jst": "22:25",
+        "airing_at": 1797945900,
+        "score": "6.50",
+        "formato": "ONA",
+        "generos": [
+          "Slice of Life"
+        ],
+        "estudio": "Monster's Egg"
+      },
+      {
         "mal_id": 62484,
         "anilist_id": 198727,
         "titulo": "Chitose-kun wa Ramune Bin no Naka Part 2",
@@ -319,7 +336,7 @@
         "total_episodios": 11,
         "hora_jst": "23:00",
         "airing_at": 1797948000,
-        "score": "7.80",
+        "score": "7.90",
         "formato": "TV",
         "generos": [
           "Comedy",
@@ -576,6 +593,25 @@
     ],
     "thursday": [
       {
+        "mal_id": 62740,
+        "anilist_id": 122510,
+        "titulo": "Xue Zhong Han Dao Xíng",
+        "titulo_ingles": "Warriors Brisk in Snow",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg",
+        "episodio_actual": 5,
+        "total_episodios": 30,
+        "hora_jst": "11:00",
+        "airing_at": 1798077600,
+        "score": null,
+        "formato": "ONA",
+        "generos": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "estudio": "Build Dream"
+      },
+      {
         "mal_id": 62945,
         "anilist_id": 206283,
         "titulo": "Diyi Xulie 2",
@@ -697,7 +733,7 @@
         "total_episodios": 12,
         "hora_jst": "24:30",
         "airing_at": 1798039800,
-        "score": "5.00",
+        "score": "4.90",
         "formato": "TV",
         "generos": [
           "Action",
@@ -746,49 +782,15 @@
         "estudio": "Zero-G"
       },
       {
-        "mal_id": 65007,
-        "anilist_id": 217577,
-        "titulo": "Mazenchu",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217577-bYfoFScj9Pwi.jpg",
-        "episodio_actual": 12,
-        "total_episodios": null,
-        "hora_jst": "09:50",
-        "airing_at": 1797555000,
-        "score": null,
-        "formato": "TV_SHORT",
-        "generos": [
-          "Slice of Life"
-        ],
-        "estudio": "Studio Nanahoshi"
-      },
-      {
-        "mal_id": null,
-        "anilist_id": 122510,
-        "titulo": "Xue Zhong Han Dao Xíng",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx122510-DJKXCRJcpxdF.jpg",
-        "episodio_actual": 4,
-        "total_episodios": 30,
-        "hora_jst": "11:00",
-        "airing_at": 1797559200,
-        "score": null,
-        "formato": "ONA",
-        "generos": [
-          "Fantasy"
-        ],
-        "estudio": "Base Media"
-      },
-      {
         "mal_id": 62958,
         "anilist_id": 202846,
         "titulo": "Zhen Hun Jie 5",
         "titulo_ingles": "RAKSHASA STREET 5",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
-        "episodio_actual": 2,
+        "episodio_actual": 3,
         "total_episodios": 30,
         "hora_jst": "12:00",
-        "airing_at": 1797562800,
+        "airing_at": 1798167600,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -803,10 +805,10 @@
         "titulo": "Pan Dorobou",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg",
-        "episodio_actual": 12,
+        "episodio_actual": 13,
         "total_episodios": 26,
         "hora_jst": "18:40",
-        "airing_at": 1797586800,
+        "airing_at": 1798191600,
         "score": "5.20",
         "formato": "TV_SHORT",
         "generos": [
@@ -815,34 +817,15 @@
         "estudio": "Shin-Ei Animation"
       },
       {
-        "mal_id": 53876,
-        "anilist_id": 158871,
-        "titulo": "Pocket Monsters (2023)",
-        "titulo_ingles": "Pokémon Horizons: The Series",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx158871-GBM9AMDfDRSu.jpg",
-        "episodio_actual": 162,
-        "total_episodios": 162,
-        "hora_jst": "18:55",
-        "airing_at": 1797587700,
-        "score": "7.30",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "estudio": "OLM"
-      },
-      {
         "mal_id": 56566,
         "anilist_id": 165159,
         "titulo": "BEYBLADE X",
         "titulo_ingles": "BEYBLADE X",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png",
-        "episodio_actual": 145,
+        "episodio_actual": 146,
         "total_episodios": null,
         "hora_jst": "19:00",
-        "airing_at": 1797588000,
+        "airing_at": 1798192800,
         "score": "6.50",
         "formato": "TV",
         "generos": [
@@ -858,10 +841,10 @@
         "titulo": "Demons' Crest",
         "titulo_ingles": "Devils' Crest",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-        "episodio_actual": 8,
+        "episodio_actual": 9,
         "total_episodios": null,
         "hora_jst": "21:00",
-        "airing_at": 1797595200,
+        "airing_at": 1798200000,
         "score": "5.20",
         "formato": "ONA",
         "generos": [
@@ -872,33 +855,15 @@
         "estudio": "Production I.G"
       },
       {
-        "mal_id": 65009,
-        "anilist_id": 216895,
-        "titulo": "Aoki Denshou: Welsh & Shedar",
-        "titulo_ingles": "Welsh & Shedar",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "21:25",
-        "airing_at": 1797596700,
-        "score": "5.90",
-        "formato": "TV",
-        "generos": [
-          "Adventure",
-          "Fantasy"
-        ],
-        "estudio": "Studio Massket"
-      },
-      {
         "mal_id": 61014,
         "anilist_id": 186742,
         "titulo": "Toaru Anbu no ITEM",
         "titulo_ingles": "A Certain Dark Item",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
-        "episodio_actual": 10,
+        "episodio_actual": 11,
         "total_episodios": 11,
         "hora_jst": "22:30",
-        "airing_at": 1797600600,
+        "airing_at": 1798205400,
         "score": "6.60",
         "formato": "TV",
         "generos": [
@@ -908,33 +873,15 @@
         "estudio": "J.C.STAFF"
       },
       {
-        "mal_id": 61987,
-        "anilist_id": 195516,
-        "titulo": "Kusuriya no Hitorigoto 3rd Season",
-        "titulo_ingles": "The Apothecary Diaries Season 3",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195516-MJpUZlOberqH.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "23:00",
-        "airing_at": 1797602400,
-        "score": "8.50",
-        "formato": "TV",
-        "generos": [
-          "Drama",
-          "Mystery"
-        ],
-        "estudio": "OLM"
-      },
-      {
         "mal_id": 63293,
         "anilist_id": 205909,
         "titulo": "Hotaru no Yomeiri",
         "titulo_ingles": "Firefly Wedding",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "23:30",
-        "airing_at": 1797604200,
+        "airing_at": 1798209000,
         "score": "7.70",
         "formato": "TV",
         "generos": [
@@ -942,25 +889,6 @@
           "Romance"
         ],
         "estudio": "david production"
-      },
-      {
-        "mal_id": 63181,
-        "anilist_id": 204650,
-        "titulo": "Tougen Anki: Nikko・Kegon no Taki-hen",
-        "titulo_ingles": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "23:30",
-        "airing_at": 1797604200,
-        "score": "7.30",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Mystery",
-          "Supernatural"
-        ],
-        "estudio": "Studio Hibari"
       },
       {
         "mal_id": 62615,
@@ -1005,10 +933,10 @@
         "titulo": "Tokyo Revengers: Santen Sensou-hen",
         "titulo_ingles": "Tokyo Revengers: War of the Three Titans Arc",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
-        "episodio_actual": 12,
+        "episodio_actual": 13,
         "total_episodios": 13,
         "hora_jst": "01:23",
-        "airing_at": 1797610980,
+        "airing_at": 1798215780,
         "score": "7.80",
         "formato": "TV",
         "generos": [
@@ -1393,25 +1321,6 @@
           "Supernatural"
         ],
         "estudio": "Studio Palette"
-      },
-      {
-        "mal_id": 63061,
-        "anilist_id": 203490,
-        "titulo": "Uchi no Otouto-domo ga Sumimasen",
-        "titulo_ingles": "Please Excuse My Younger Brothers",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg",
-        "episodio_actual": 24,
-        "total_episodios": 24,
-        "hora_jst": "24:00",
-        "airing_at": 1797606000,
-        "score": "7.00",
-        "formato": "TV",
-        "generos": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "estudio": "Lay-duce"
       }
     ],
     "sunday": [
@@ -1651,7 +1560,7 @@
         "titulo_ingles": "Aoashi Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
         "episodio_actual": 12,
-        "total_episodios": 24,
+        "total_episodios": null,
         "hora_jst": "17:00",
         "airing_at": 1797753600,
         "score": "8.20",
@@ -1817,7 +1726,7 @@
         "titulo_ingles": "TANK CHAIR",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209499-S0sWFrCpft85.jpg",
         "episodio_actual": 12,
-        "total_episodios": null,
+        "total_episodios": 12,
         "hora_jst": "23:00",
         "airing_at": 1797775200,
         "score": "6.10",
