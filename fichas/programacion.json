@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T21:43:42.815Z",
-  "total": 101,
+  "actualizado": "2026-12-19T21:01:30.543Z",
+  "total": 93,
   "dias": {
     "monday": [
       {
@@ -336,7 +336,7 @@
         "total_episodios": 11,
         "hora_jst": "23:00",
         "airing_at": 1797948000,
-        "score": "7.90",
+        "score": "7.80",
         "formato": "TV",
         "generos": [
           "Comedy",
@@ -772,7 +772,7 @@
         "total_episodios": 12,
         "hora_jst": "02:28",
         "airing_at": 1798133280,
-        "score": "6.50",
+        "score": "6.60",
         "formato": "TV",
         "generos": [
           "Action",
@@ -900,7 +900,7 @@
         "total_episodios": 12,
         "hora_jst": "24:00",
         "airing_at": 1798124400,
-        "score": "6.00",
+        "score": "6.10",
         "formato": "TV",
         "generos": [
           "Slice of Life"
@@ -953,10 +953,10 @@
         "titulo": "Ghost Meets Gal!",
         "titulo_ingles": "Ghost Meets Gal!",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214703-iXoaVH6UkiZd.png",
-        "episodio_actual": 13,
+        "episodio_actual": 14,
         "total_episodios": null,
         "hora_jst": "08:00",
-        "airing_at": 1797634800,
+        "airing_at": 1798239600,
         "score": "5.60",
         "formato": "TV_SHORT",
         "generos": [
@@ -971,10 +971,10 @@
         "titulo": "Rilakkuma",
         "titulo_ingles": "RILAKKUMA",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
-        "episodio_actual": 37,
+        "episodio_actual": 38,
         "total_episodios": null,
         "hora_jst": "09:26",
-        "airing_at": 1797639960,
+        "airing_at": 1798244760,
         "score": "6.50",
         "formato": "TV_SHORT",
         "generos": [
@@ -989,11 +989,11 @@
         "titulo": "Keroro Gunsou☆",
         "titulo_ingles": "KERORO☆",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
-        "episodio_actual": 12,
+        "episodio_actual": 13,
         "total_episodios": null,
         "hora_jst": "09:30",
-        "airing_at": 1797640200,
-        "score": "6.00",
+        "airing_at": 1799454600,
+        "score": "5.90",
         "formato": "TV",
         "generos": [
           "Comedy",
@@ -1002,32 +1002,15 @@
         "estudio": "Bandai Namco Pictures"
       },
       {
-        "mal_id": 64789,
-        "anilist_id": 214968,
-        "titulo": "Nezumi-kun no Chokki (TV) 2nd Season",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214968-rrPSP2nKF40C.jpg",
-        "episodio_actual": 12,
-        "total_episodios": null,
-        "hora_jst": "09:30",
-        "airing_at": 1797640200,
-        "score": null,
-        "formato": "TV_SHORT",
-        "generos": [
-          "Fantasy"
-        ],
-        "estudio": "Creadom8"
-      },
-      {
         "mal_id": 61619,
         "anilist_id": 214260,
         "titulo": "Zeri Feisheng",
         "titulo_ingles": "A Good Day to Ascend",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214260-m2fg5OwduwSt.jpg",
-        "episodio_actual": 25,
+        "episodio_actual": 26,
         "total_episodios": 30,
         "hora_jst": "10:00",
-        "airing_at": 1797642000,
+        "airing_at": 1798246800,
         "score": "6.50",
         "formato": "ONA",
         "generos": [
@@ -1043,10 +1026,10 @@
         "titulo": "Douluo Dalu 2: Jueshi Tangmen",
         "titulo_ingles": "Soul Land 2: The Peerless Tang Clan",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137683-IMuvIECdZNBh.png",
-        "episodio_actual": 184,
+        "episodio_actual": 185,
         "total_episodios": 202,
         "hora_jst": "11:00",
-        "airing_at": 1797645600,
+        "airing_at": 1798250400,
         "score": "7.80",
         "formato": "ONA",
         "generos": [
@@ -1063,10 +1046,10 @@
         "titulo": "Fanren Xiu Xian Zhuan Di Wu Ji",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202851-iHwg4I1NdfMx.jpg",
-        "episodio_actual": 29,
+        "episodio_actual": 30,
         "total_episodios": 52,
         "hora_jst": "12:00",
-        "airing_at": 1797649200,
+        "airing_at": 1798254000,
         "score": "7.60",
         "formato": "ONA",
         "generos": [
@@ -1077,30 +1060,15 @@
         "estudio": "Original Force, Wonder Cat Animation"
       },
       {
-        "mal_id": 63901,
-        "anilist_id": 209709,
-        "titulo": "Sirotan",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209709-Wz8BKL1fm5MC.png",
-        "episodio_actual": 12,
-        "total_episodios": null,
-        "hora_jst": "16:29",
-        "airing_at": 1797665340,
-        "score": null,
-        "formato": "TV",
-        "generos": [],
-        "estudio": "Lesprit"
-      },
-      {
         "mal_id": 966,
         "anilist_id": 966,
         "titulo": "Crayon Shin-chan",
         "titulo_ingles": "Shin Chan",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b966-QUCdKAk4ls9J.jpg",
-        "episodio_actual": 1366,
+        "episodio_actual": 1367,
         "total_episodios": null,
         "hora_jst": "16:30",
-        "airing_at": 1797665400,
+        "airing_at": 1798270200,
         "score": "7.80",
         "formato": "TV",
         "generos": [
@@ -1116,10 +1084,10 @@
         "titulo": "Doraemon (2005)",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b8687-bBnJMGnih4PT.jpg",
-        "episodio_actual": 946,
+        "episodio_actual": 947,
         "total_episodios": null,
         "hora_jst": "17:00",
-        "airing_at": 1797667200,
+        "airing_at": 1798272000,
         "score": "7.70",
         "formato": "TV",
         "generos": [
@@ -1135,10 +1103,10 @@
         "titulo": "Shuiro no Kamen",
         "titulo_ingles": "The Vermilion Mask",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": null,
         "hora_jst": "17:30",
-        "airing_at": 1797669000,
+        "airing_at": 1798273800,
         "score": "6.70",
         "formato": "TV",
         "generos": [
@@ -1154,10 +1122,10 @@
         "titulo": "Meitantei Conan",
         "titulo_ingles": "Detective Conan",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
-        "episodio_actual": 1224,
+        "episodio_actual": 1225,
         "total_episodios": null,
         "hora_jst": "18:00",
-        "airing_at": 1797670800,
+        "airing_at": 1798275600,
         "score": "8.20",
         "formato": "TV",
         "generos": [
@@ -1174,10 +1142,10 @@
         "titulo": "Marronnier Oukoku no Shichinin no Kishi",
         "titulo_ingles": "The Seven Knights of the Marronnier Kingdom",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 20,
         "hora_jst": "18:25",
-        "airing_at": 1797672300,
+        "airing_at": 1798277100,
         "score": "7.10",
         "formato": "TV",
         "generos": [
@@ -1193,10 +1161,10 @@
         "titulo": "Huo Wang",
         "titulo_ingles": "Huo Wang",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205907-kwoIib8HTf1r.jpg",
-        "episodio_actual": 5,
+        "episodio_actual": 6,
         "total_episodios": 18,
         "hora_jst": "19:00",
-        "airing_at": 1797674400,
+        "airing_at": 1798279200,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -1209,53 +1177,15 @@
         "estudio": "D.ROCK-ART"
       },
       {
-        "mal_id": 59787,
-        "anilist_id": 180894,
-        "titulo": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-        "titulo_ingles": "Romelia War Chronicle",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180894-o3pz4DWFm3je.png",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "21:00",
-        "airing_at": 1797681600,
-        "score": "7.40",
-        "formato": "ONA",
-        "generos": [
-          "Adventure",
-          "Drama",
-          "Fantasy"
-        ],
-        "estudio": "Atra"
-      },
-      {
-        "mal_id": 61153,
-        "anilist_id": 187402,
-        "titulo": "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
-        "titulo_ingles": "A Tale of the Secret Saint",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187402-ReKkLwFmMV3q.jpg",
-        "episodio_actual": 13,
-        "total_episodios": null,
-        "hora_jst": "22:00",
-        "airing_at": 1797685200,
-        "score": "6.90",
-        "formato": "ONA",
-        "generos": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "estudio": "Felix Film"
-      },
-      {
         "mal_id": 61967,
         "anilist_id": 195604,
         "titulo": "Black Clover 2nd Season",
         "titulo_ingles": "Black Clover Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
-        "episodio_actual": 12,
-        "total_episodios": null,
+        "episodio_actual": 13,
+        "total_episodios": 13,
         "hora_jst": "23:00",
-        "airing_at": 1797688800,
+        "airing_at": 1798293600,
         "score": "8.80",
         "formato": "TV",
         "generos": [
@@ -1270,10 +1200,10 @@
         "titulo": "#Zombie Sagashitemasu",
         "titulo_ingles": "#I'm Looking For a Zombie",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199007-8R1HsnflnHJE.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "23:30",
-        "airing_at": 1797690600,
+        "airing_at": 1798295400,
         "score": "5.80",
         "formato": "TV",
         "generos": [
@@ -1286,33 +1216,15 @@
         "estudio": "Studio Comet"
       },
       {
-        "mal_id": 63764,
-        "anilist_id": 209562,
-        "titulo": "Vertex Force",
-        "titulo_ingles": "VERTEX FORCE",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209562-kQQbTKDuql9p.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "23:30",
-        "airing_at": 1797690600,
-        "score": "5.40",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Mecha"
-        ],
-        "estudio": "Shogakukan Music & Digital Entertainment"
-      },
-      {
         "mal_id": 63053,
         "anilist_id": 203473,
         "titulo": "Kyoufu Collector",
         "titulo_ingles": "HORROR COLLECTOR",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "23:45",
-        "airing_at": 1797691500,
+        "airing_at": 1798296300,
         "score": "5.10",
         "formato": "TV",
         "generos": [
@@ -1324,25 +1236,6 @@
       }
     ],
     "sunday": [
-      {
-        "mal_id": 62922,
-        "anilist_id": 202250,
-        "titulo": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
-        "titulo_ingles": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202250-mpm2cvr92Au2.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "01:30",
-        "airing_at": 1797697800,
-        "score": "6.20",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "estudio": "SynergySP"
-      },
       {
         "mal_id": 63125,
         "anilist_id": 204269,
@@ -1560,7 +1453,7 @@
         "titulo_ingles": "Aoashi Season 2",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg",
         "episodio_actual": 12,
-        "total_episodios": null,
+        "total_episodios": 12,
         "hora_jst": "17:00",
         "airing_at": 1797753600,
         "score": "8.20",
@@ -1833,36 +1726,15 @@
         "estudio": "Bridge"
       },
       {
-        "mal_id": 56733,
-        "anilist_id": 169581,
-        "titulo": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
-        "titulo_ingles": "Magical Explorer",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx169581-UlAviVH36Hxi.png",
-        "episodio_actual": 13,
-        "total_episodios": 13,
-        "hora_jst": "24:00",
-        "airing_at": 1797692400,
-        "score": "6.90",
-        "formato": "ONA",
-        "generos": [
-          "Action",
-          "Adventure",
-          "Ecchi",
-          "Fantasy",
-          "Romance"
-        ],
-        "estudio": "WHITE FOX"
-      },
-      {
         "mal_id": 61578,
         "anilist_id": 191656,
         "titulo": "Seitokai ni mo Ana wa Aru!",
         "titulo_ingles": "Even the Student Council Has Its Holes!",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": 12,
         "hora_jst": "24:30",
-        "airing_at": 1797694200,
+        "airing_at": 1798299000,
         "score": "7.50",
         "formato": "TV",
         "generos": [
@@ -1871,25 +1743,6 @@
           "Slice of Life"
         ],
         "estudio": "Passione"
-      },
-      {
-        "mal_id": 63801,
-        "anilist_id": 209872,
-        "titulo": "Ranma 1/2 (2024) 3rd Season",
-        "titulo_ingles": "Ranma1/2 (2024) Season 3",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209872-RBeVPqwejHFp.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "24:55",
-        "airing_at": 1797695700,
-        "score": "7.90",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Comedy",
-          "Romance"
-        ],
-        "estudio": "MAPPA"
       }
     ]
   }
