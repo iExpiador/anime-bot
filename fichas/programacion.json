@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T21:17:46.254Z",
-  "total": 81,
+  "actualizado": "2026-12-22T00:14:19.163Z",
+  "total": 79,
   "dias": {
     "monday": [
       {
@@ -9,10 +9,10 @@
         "titulo": "Xian Ni",
         "titulo_ingles": "Renegade Immortal",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx137653-1wHbCVvABGOr.png",
-        "episodio_actual": 172,
+        "episodio_actual": 173,
         "total_episodios": 180,
         "hora_jst": "11:00",
-        "airing_at": 1797818400,
+        "airing_at": 1798423200,
         "score": "8.30",
         "formato": "ONA",
         "generos": [
@@ -24,50 +24,15 @@
         "estudio": "Build Dream"
       },
       {
-        "mal_id": 64717,
-        "anilist_id": 214593,
-        "titulo": "Yuusanchi! from Yuuhachi",
-        "titulo_ingles": "YU-SANCHi! from YU-HACHi",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
-        "episodio_actual": 23,
-        "total_episodios": null,
-        "hora_jst": "11:00",
-        "airing_at": 1797818400,
-        "score": null,
-        "formato": "TV_SHORT",
-        "generos": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "estudio": "Fanworks"
-      },
-      {
-        "mal_id": 65119,
-        "anilist_id": 218532,
-        "titulo": "Maomao no Hitorigoto 3rd Season",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png",
-        "episodio_actual": 12,
-        "total_episodios": null,
-        "hora_jst": "12:00",
-        "airing_at": 1797822000,
-        "score": null,
-        "formato": "ONA",
-        "generos": [
-          "Comedy"
-        ],
-        "estudio": ""
-      },
-      {
         "mal_id": 65184,
         "anilist_id": 218938,
         "titulo": "Hotaru no Yomeiri: Choitashi",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png",
-        "episodio_actual": 11,
+        "episodio_actual": 12,
         "total_episodios": null,
         "hora_jst": "18:00",
-        "airing_at": 1797843600,
+        "airing_at": 1798448400,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -77,55 +42,15 @@
         "estudio": "NOKID"
       },
       {
-        "mal_id": 63409,
-        "anilist_id": 207191,
-        "titulo": "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-        "titulo_ingles": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "21:30",
-        "airing_at": 1797856200,
-        "score": "7.70",
-        "formato": "TV",
-        "generos": [
-          "Fantasy",
-          "Romance"
-        ],
-        "estudio": "diomedéa"
-      },
-      {
-        "mal_id": 63712,
-        "anilist_id": 209219,
-        "titulo": "Tensei Goblin Dakedo Shitsumon Aru?",
-        "titulo_ingles": "So What's Wrong with Getting Reborn as a Goblin?",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "22:00",
-        "airing_at": 1797858000,
-        "score": "6.40",
-        "formato": "ONA",
-        "generos": [
-          "Action",
-          "Adventure",
-          "Comedy",
-          "Drama",
-          "Fantasy",
-          "Romance"
-        ],
-        "estudio": "BAKKKA"
-      },
-      {
         "mal_id": 63098,
         "anilist_id": 204011,
         "titulo": "PSYЯEN",
         "titulo_ingles": "PSYREN",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
-        "episodio_actual": 9,
-        "total_episodios": null,
+        "episodio_actual": 10,
+        "total_episodios": 10,
         "hora_jst": "23:00",
-        "airing_at": 1797861600,
+        "airing_at": 1798466400,
         "score": "6.90",
         "formato": "TV",
         "generos": [
@@ -134,29 +59,28 @@
           "Sci-Fi"
         ],
         "estudio": "Satelight"
+      },
+      {
+        "mal_id": 63753,
+        "anilist_id": 209463,
+        "titulo": "Kanata Kara",
+        "titulo_ingles": "From Far Away",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
+        "episodio_actual": 13,
+        "total_episodios": null,
+        "hora_jst": "24:00",
+        "airing_at": 1798988400,
+        "score": "7.00",
+        "formato": "TV",
+        "generos": [
+          "Adventure",
+          "Fantasy",
+          "Romance"
+        ],
+        "estudio": "Studio DEEN"
       }
     ],
     "tuesday": [
-      {
-        "mal_id": 54344,
-        "anilist_id": 160803,
-        "titulo": "Mahou Shoujo Ikusei Keikaku: restart",
-        "titulo_ingles": "MAGICAL GIRL RAISING PROJECT restart",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "02:00",
-        "airing_at": 1797872400,
-        "score": "6.30",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Fantasy",
-          "Mahou Shoujo",
-          "Thriller"
-        ],
-        "estudio": "SynergySP"
-      },
       {
         "mal_id": 64388,
         "anilist_id": 213188,
@@ -239,7 +163,7 @@
         "total_episodios": 11,
         "hora_jst": "23:00",
         "airing_at": 1797948000,
-        "score": "7.80",
+        "score": "7.90",
         "formato": "TV",
         "generos": [
           "Comedy",
@@ -314,7 +238,7 @@
         "total_episodios": 11,
         "hora_jst": "01:45",
         "airing_at": 1797957900,
-        "score": "5.20",
+        "score": "5.30",
         "formato": "TV",
         "generos": [
           "Mecha",
@@ -422,7 +346,7 @@
         "titulo_ingles": "The World's Strongest Witch",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg",
         "episodio_actual": 12,
-        "total_episodios": null,
+        "total_episodios": 12,
         "hora_jst": "22:00",
         "airing_at": 1798030800,
         "score": "7.10",
@@ -675,7 +599,7 @@
         "total_episodios": 12,
         "hora_jst": "02:28",
         "airing_at": 1798133280,
-        "score": "6.60",
+        "score": "6.50",
         "formato": "TV",
         "generos": [
           "Action",
@@ -809,6 +733,24 @@
           "Slice of Life"
         ],
         "estudio": "East Fish Studio"
+      },
+      {
+        "mal_id": 64717,
+        "anilist_id": 214593,
+        "titulo": "Yuusanchi! from Yuuhachi",
+        "titulo_ingles": "YU-SANCHi! from YU-HACHi",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214593-WZ0HaPSRae2E.png",
+        "episodio_actual": 24,
+        "total_episodios": null,
+        "hora_jst": "24:00",
+        "airing_at": 1798124400,
+        "score": null,
+        "formato": "TV_SHORT",
+        "generos": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "estudio": "Fanworks"
       },
       {
         "mal_id": 59741,
@@ -1172,6 +1114,23 @@
         "estudio": "Imagica Infos, Imageworks Studio"
       },
       {
+        "mal_id": 64028,
+        "anilist_id": 218011,
+        "titulo": "Tanuki to Kitsune (TV)",
+        "titulo_ingles": "Raccoon Dog & Fox",
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218011-dPgr1MlfSuhH.jpg",
+        "episodio_actual": 13,
+        "total_episodios": null,
+        "hora_jst": "07:00",
+        "airing_at": 1798322400,
+        "score": null,
+        "formato": "TV_SHORT",
+        "generos": [
+          "Comedy"
+        ],
+        "estudio": "Akatsuki Media Studio"
+      },
+      {
         "mal_id": 60534,
         "anilist_id": 185646,
         "titulo": "Koupen-chan",
@@ -1325,7 +1284,7 @@
         "total_episodios": 12,
         "hora_jst": "17:00",
         "airing_at": 1798358400,
-        "score": "7.40",
+        "score": "7.30",
         "formato": "TV",
         "generos": [
           "Action",
