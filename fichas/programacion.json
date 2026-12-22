@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T00:14:19.163Z",
-  "total": 79,
+  "actualizado": "2026-12-22T22:51:23.451Z",
+  "total": 74,
   "dias": {
     "monday": [
       {
@@ -87,10 +87,10 @@
         "titulo": "Jueshi Zhan Hun 2",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213188-zwmmMVqqUjh8.png",
-        "episodio_actual": 29,
+        "episodio_actual": 30,
         "total_episodios": 100,
         "hora_jst": "11:00",
-        "airing_at": 1797904800,
+        "airing_at": 1798509600,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -106,10 +106,10 @@
         "titulo": "Kyouran Reijou Nia Liston",
         "titulo_ingles": "Nia Liston: The Merciless Maiden",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
-        "episodio_actual": 12,
+        "episodio_actual": 13,
         "total_episodios": 25,
         "hora_jst": "21:25",
-        "airing_at": 1797942300,
+        "airing_at": 1799151900,
         "score": "7.30",
         "formato": "TV",
         "generos": [
@@ -119,33 +119,15 @@
         "estudio": "KONAMI animation"
       },
       {
-        "mal_id": 63754,
-        "anilist_id": 209502,
-        "titulo": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-        "titulo_ingles": "The Cold Sato-san is Only Sweet to Me",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "22:00",
-        "airing_at": 1797944400,
-        "score": "6.50",
-        "formato": "TV",
-        "generos": [
-          "Comedy",
-          "Romance"
-        ],
-        "estudio": "Tezuka Productions"
-      },
-      {
         "mal_id": 63151,
         "anilist_id": 204656,
         "titulo": "mofusand",
         "titulo_ingles": null,
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
-        "episodio_actual": 51,
+        "episodio_actual": 52,
         "total_episodios": null,
         "hora_jst": "22:25",
-        "airing_at": 1797945900,
+        "airing_at": 1798550700,
         "score": "6.50",
         "formato": "ONA",
         "generos": [
@@ -154,51 +136,15 @@
         "estudio": "Monster's Egg"
       },
       {
-        "mal_id": 62484,
-        "anilist_id": 198727,
-        "titulo": "Chitose-kun wa Ramune Bin no Naka Part 2",
-        "titulo_ingles": "Chitose Is in the Ramune Bottle 2nd Cour",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg",
-        "episodio_actual": 11,
-        "total_episodios": 11,
-        "hora_jst": "23:00",
-        "airing_at": 1797948000,
-        "score": "7.90",
-        "formato": "TV",
-        "generos": [
-          "Comedy",
-          "Romance"
-        ],
-        "estudio": "feel."
-      },
-      {
-        "mal_id": 62696,
-        "anilist_id": 200294,
-        "titulo": "Choujun! Choujou Senpai",
-        "titulo_ingles": "Super Psychic Policeman Chojo",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200294-E6KIgkFaJOfG.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "23:00",
-        "airing_at": 1797948000,
-        "score": "6.50",
-        "formato": "TV",
-        "generos": [
-          "Comedy",
-          "Slice of Life"
-        ],
-        "estudio": "Arvo Animation"
-      },
-      {
         "mal_id": 63818,
         "anilist_id": 187990,
         "titulo": "Battle Spirits [Re] Zekkai no Kuu",
         "titulo_ingles": "Battle Spirits [Re] Zekkai No Ku",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png",
-        "episodio_actual": 11,
-        "total_episodios": null,
+        "episodio_actual": 12,
+        "total_episodios": 12,
         "hora_jst": "23:00",
-        "airing_at": 1797948000,
+        "airing_at": 1798552800,
         "score": "5.20",
         "formato": "TV",
         "generos": [
@@ -213,10 +159,10 @@
         "titulo": "Gensou Suikoden",
         "titulo_ingles": "Suikoden",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg",
-        "episodio_actual": 12,
+        "episodio_actual": 13,
         "total_episodios": 23,
         "hora_jst": "23:30",
-        "airing_at": 1797949800,
+        "airing_at": 1798554600,
         "score": "5.70",
         "formato": "TV",
         "generos": [
@@ -229,33 +175,15 @@
     ],
     "wednesday": [
       {
-        "mal_id": 59415,
-        "anilist_id": 179876,
-        "titulo": "DARK MACHINE: The Animation",
-        "titulo_ingles": "DARK MACHINE THE ANIMATION",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg",
-        "episodio_actual": 11,
-        "total_episodios": 11,
-        "hora_jst": "01:45",
-        "airing_at": 1797957900,
-        "score": "5.30",
-        "formato": "TV",
-        "generos": [
-          "Mecha",
-          "Sci-Fi"
-        ],
-        "estudio": "Production +h"
-      },
-      {
         "mal_id": null,
         "anilist_id": 218008,
         "titulo": "Chibi Godzilla no Gyakushuu Season 4",
         "titulo_ingles": "Chibi Godzilla Raids Again Season 4",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b218008-pDrQDUyfAnm6.jpg",
-        "episodio_actual": 20,
+        "episodio_actual": 21,
         "total_episodios": null,
         "hora_jst": "07:06",
-        "airing_at": 1797977160,
+        "airing_at": 1799186760,
         "score": null,
         "formato": "TV_SHORT",
         "generos": [
@@ -396,26 +324,6 @@
           "Mecha"
         ],
         "estudio": "E&H Production"
-      },
-      {
-        "mal_id": 63431,
-        "anilist_id": 207329,
-        "titulo": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-        "titulo_ingles": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "24:00",
-        "airing_at": 1797951600,
-        "score": "7.30",
-        "formato": "TV",
-        "generos": [
-          "Adventure",
-          "Comedy",
-          "Fantasy",
-          "Slice of Life"
-        ],
-        "estudio": "P.A.WORKS"
       }
     ],
     "thursday": [
@@ -1209,7 +1117,7 @@
         "total_episodios": 52,
         "hora_jst": "11:00",
         "airing_at": 1798336800,
-        "score": "7.60",
+        "score": "7.70",
         "formato": "ONA",
         "generos": [
           "Action",
@@ -1455,7 +1363,7 @@
         "total_episodios": 13,
         "hora_jst": "23:45",
         "airing_at": 1798382700,
-        "score": "6.10",
+        "score": "6.20",
         "formato": "TV",
         "generos": [
           "Action",
