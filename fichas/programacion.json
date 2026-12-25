@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T22:37:04.807Z",
-  "total": 63,
+  "actualizado": "2026-12-25T22:37:53.687Z",
+  "total": 60,
   "dias": {
     "monday": [
       {
@@ -119,23 +119,6 @@
         "estudio": "KONAMI animation"
       },
       {
-        "mal_id": 63151,
-        "anilist_id": 204656,
-        "titulo": "mofusand",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
-        "episodio_actual": 52,
-        "total_episodios": null,
-        "hora_jst": "22:25",
-        "airing_at": 1798550700,
-        "score": "6.50",
-        "formato": "ONA",
-        "generos": [
-          "Slice of Life"
-        ],
-        "estudio": "Monster's Egg"
-      },
-      {
         "mal_id": 63818,
         "anilist_id": 187990,
         "titulo": "Battle Spirits [Re] Zekkai no Kuu",
@@ -191,6 +174,23 @@
           "Fantasy"
         ],
         "estudio": "Pie in the sky"
+      },
+      {
+        "mal_id": 63151,
+        "anilist_id": 204656,
+        "titulo": "mofusand",
+        "titulo_ingles": null,
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b204656-KXjxVB4bBhl8.jpg",
+        "episodio_actual": 53,
+        "total_episodios": null,
+        "hora_jst": "08:00",
+        "airing_at": 1798585200,
+        "score": "6.50",
+        "formato": "ONA",
+        "generos": [
+          "Slice of Life"
+        ],
+        "estudio": "Monster's Egg"
       },
       {
         "mal_id": 62248,
@@ -373,10 +373,10 @@
         "titulo": "Zhen Hun Jie 5",
         "titulo_ingles": "RAKSHASA STREET 5",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202846-FI5xpQsZJplm.png",
-        "episodio_actual": 3,
+        "episodio_actual": 4,
         "total_episodios": 30,
         "hora_jst": "12:00",
-        "airing_at": 1798167600,
+        "airing_at": 1798772400,
         "score": null,
         "formato": "ONA",
         "generos": [
@@ -386,32 +386,15 @@
         "estudio": "L² Studio"
       },
       {
-        "mal_id": 62039,
-        "anilist_id": 194207,
-        "titulo": "Pan Dorobou",
-        "titulo_ingles": null,
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194207-7n4M6jOwLdcF.jpg",
-        "episodio_actual": 13,
-        "total_episodios": 26,
-        "hora_jst": "18:40",
-        "airing_at": 1798191600,
-        "score": "5.20",
-        "formato": "TV_SHORT",
-        "generos": [
-          "Comedy"
-        ],
-        "estudio": "Shin-Ei Animation"
-      },
-      {
         "mal_id": 56566,
         "anilist_id": 165159,
         "titulo": "BEYBLADE X",
         "titulo_ingles": "BEYBLADE X",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx165159-aCFC9Sng7t4M.png",
-        "episodio_actual": 146,
+        "episodio_actual": 147,
         "total_episodios": null,
         "hora_jst": "19:00",
-        "airing_at": 1798192800,
+        "airing_at": 1806660000,
         "score": "6.50",
         "formato": "TV",
         "generos": [
@@ -427,10 +410,10 @@
         "titulo": "Demons' Crest",
         "titulo_ingles": "Devils' Crest",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-        "episodio_actual": 9,
+        "episodio_actual": 10,
         "total_episodios": null,
         "hora_jst": "21:00",
-        "airing_at": 1798200000,
+        "airing_at": 1798804800,
         "score": "5.20",
         "formato": "ONA",
         "generos": [
@@ -439,65 +422,9 @@
           "Fantasy"
         ],
         "estudio": "Production I.G"
-      },
-      {
-        "mal_id": 61014,
-        "anilist_id": 186742,
-        "titulo": "Toaru Anbu no ITEM",
-        "titulo_ingles": "A Certain Dark Item",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
-        "episodio_actual": 11,
-        "total_episodios": 11,
-        "hora_jst": "22:30",
-        "airing_at": 1798205400,
-        "score": "6.60",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Sci-Fi"
-        ],
-        "estudio": "J.C.STAFF"
-      },
-      {
-        "mal_id": 63293,
-        "anilist_id": 205909,
-        "titulo": "Hotaru no Yomeiri",
-        "titulo_ingles": "Firefly Wedding",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-        "episodio_actual": 12,
-        "total_episodios": 12,
-        "hora_jst": "23:30",
-        "airing_at": 1798209000,
-        "score": "7.70",
-        "formato": "TV",
-        "generos": [
-          "Drama",
-          "Romance"
-        ],
-        "estudio": "david production"
       }
     ],
     "saturday": [
-      {
-        "mal_id": 59088,
-        "anilist_id": 178083,
-        "titulo": "Tokyo Revengers: Santen Sensou-hen",
-        "titulo_ingles": "Tokyo Revengers: War of the Three Titans Arc",
-        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
-        "episodio_actual": 13,
-        "total_episodios": 13,
-        "hora_jst": "01:23",
-        "airing_at": 1798215780,
-        "score": "7.80",
-        "formato": "TV",
-        "generos": [
-          "Action",
-          "Drama",
-          "Romance",
-          "Supernatural"
-        ],
-        "estudio": "LIDENFILMS"
-      },
       {
         "mal_id": 64718,
         "anilist_id": 214703,
@@ -655,7 +582,7 @@
         "titulo_ingles": "The Vermilion Mask",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195571-fvj7u5GI7BRT.jpg",
         "episodio_actual": 12,
-        "total_episodios": null,
+        "total_episodios": 12,
         "hora_jst": "17:30",
         "airing_at": 1798273800,
         "score": "6.70",
@@ -906,6 +833,23 @@
         "estudio": "OLM, Dongwoo Animation"
       },
       {
+        "mal_id": 65466,
+        "anilist_id": 217787,
+        "titulo": "Pop Pap Polters",
+        "titulo_ingles": null,
+        "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b217787-NHLlgGiqy59P.jpg",
+        "episodio_actual": 12,
+        "total_episodios": 12,
+        "hora_jst": "10:00",
+        "airing_at": 1798333200,
+        "score": null,
+        "formato": "TV_SHORT",
+        "generos": [
+          "Slice of Life"
+        ],
+        "estudio": "MOZU STUDIOS"
+      },
+      {
         "mal_id": 64398,
         "anilist_id": 213356,
         "titulo": "Guangyin Zhi Wai 2",
@@ -1103,7 +1047,7 @@
         "total_episodios": null,
         "hora_jst": "23:15",
         "airing_at": 1798380900,
-        "score": "8.00",
+        "score": "7.90",
         "formato": "TV",
         "generos": [
           "Action",
@@ -1140,7 +1084,7 @@
         "titulo_ingles": "Full Clearing Another World under a Goddess with Zero Believers",
         "imagen": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205896-ElrV8oVAsuax.jpg",
         "episodio_actual": 12,
-        "total_episodios": null,
+        "total_episodios": 12,
         "hora_jst": "23:30",
         "airing_at": 1798381800,
         "score": "6.50",
